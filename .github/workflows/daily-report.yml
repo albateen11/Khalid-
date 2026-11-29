@@ -1,10 +1,9 @@
 name: Hammor Co. daily report
 
 on:
-  schedule:
-    # 04:15 UTC = 08:15 UAE, Monday–Friday. GitHub can start scheduled jobs late,
-    # so the job starts early, builds the report, and waits to send it at 09:00 UAE time.
-    - cron: "15 4 * * 1-5"
+  # The daily meeting now runs as a scheduled Claude task (no secrets needed).
+  # This workflow is kept for manual runs only. To run it on a schedule instead, add the
+  # four secrets (see README) and restore:  schedule: [{cron: "15 4 * * 1-5"}]
   workflow_dispatch:
     inputs:
       send:
