@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-08",
+  "date_label": "Tuesday, 8 December 2026",
+  "generated_at": "2026-12-08T08:55:00+04:00",
+  "ai_used": true,
+  "client_name": "",
+  "market": {
+    "ADX": {
+      "stocks_covered": 10,
+      "advancers": 6,
+      "decliners": 3,
+      "avg_change_1d": 0.006,
+      "avg_change_1m": 0.07,
+      "top_gainers": [
+        {
+          "symbol": "ALDAR.AD",
+          "name": "Aldar Properties",
+          "chg_1d": 0.013
+        },
+        {
+          "symbol": "ADNOCGAS.AD",
+          "name": "ADNOC Gas",
+          "chg_1d": 0.01
+        },
+        {
+          "symbol": "BOROUGE.AD",
+          "name": "Borouge",
+          "chg_1d": 0.008
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "PUREHEALTH.AD",
+          "name": "PureHealth",
+          "chg_1d": -0.007
+        },
+        {
+          "symbol": "ADNOCLS.AD",
+          "name": "ADNOC Logistics & Services",
+          "chg_1d": -0.004
+        }
+      ]
+    },
+    "DFM": {
+      "stocks_covered": 8,
+      "advancers": 4,
+      "decliners": 3,
+      "avg_change_1d": 0.001,
+      "avg_change_1m": 0.15,
+      "top_gainers": [
+        {
+          "symbol": "EMAAR.AE",
+          "name": "Emaar Properties",
+          "chg_1d": 0.005
+        },
+        {
+          "symbol": "PARKIN.AE",
+          "name": "Parkin",
+          "chg_1d": 0.004
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "AIRARABIA.AE",
+          "name": "Air Arabia",
+          "chg_1d": -0.009
+        },
+        {
+          "symbol": "DIB.AE",
+          "name": "Dubai Islamic Bank",
+          "chg_1d": -0.005
+        }
+      ]
+    }
+  },
+  "sharia": {},
+  "failed": [],
+  "screen": [
+    {
+      "symbol": "ADNOCGAS.AD",
+      "name": "ADNOC Gas",
+      "exchange": "ADX",
+      "sector": "Energy",
+      "price": 3.6,
+      "sharia_status": "Compliant",
+      "purification_pct": 0.5
+    },
+    {
+      "symbol": "ADNOCDRILL.AD",
+      "name": "ADNOC Drilling",
+      "exchange": "ADX",
+      "sector": "Energy",
+      "price": 5.8,
+      "sharia_status": "Compliant",
+      "purification_pct": 0.5
+    },
+    {
+      "symbol": "ADNOCDIST.AD",
+      "name": "ADNOC Distribution",
+      "exchange": "ADX",
+      "sector": "Energy",
+      "price": 3.95,
+      "sharia_status": "Compliant",
+      "purification_pct": 2.0
+    },
+    {
+      "symbol": "ADNOCLS.AD",
+      "name": "ADNOC Logistics & Services",
+      "exchange": "ADX",
+      "sector": "Energy",
+      "price": 8.11,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.0
+    },
+    {
+      "symbol": "BOROUGE.AD",
+      "name": "Borouge",
+      "exchange": "ADX",
+      "sector": "Materials",
+      "price": 2.5,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.0
+    },
+    {
+      "symbol": "ALDAR.AD",
+      "name": "Aldar Properties",
+      "exchange": "ADX",
+      "sector": "Real Estate",
+      "price": 9.64,
+      "sharia_status": "Compliant",
+      "purification_pct": 2.0
+    },
+    {
+      "symbol": "MODON.AD",
+      "name": "Modon Holding",
+      "exchange": "ADX",
+      "sector": "Real Estate",
+      "price": 3.05,
+      "sharia_status": "Needs Sharia review",
+      "purification_pct": 0.0
+    },
+    {
+      "symbol": "EAND.AD",
+      "name": "e& (Emirates Telecommunications)",
+      "exchange": "ADX",
+      "sector": "Telecom",
+      "price": 22.4,
+      "sharia_status": "Needs Sharia review",
+      "purification_pct": 2.0
+    },
+    {
+      "symbol": "PUREHEALTH.AD",
+      "name": "PureHealth",
+      "exchange": "ADX",
+      "sector": "Healthcare",
+      "price": 2.85,
+      "sharia_status": "Needs Sharia review",
+      "purification_pct": 0.0
+    },
+    {
+      "symbol": "ADIB.AD",
+      "name": "Abu Dhabi Islamic Bank",
+      "exchange": "ADX",
+      "sector": "Islamic Banking",
+      "price": 24.5,
+      "sharia_status": "Compliant",
+      "purification_pct": 0.0
+    },
+    {
+      "symbol": "EMAAR.AE",
+      "name": "Emaar Properties",
+      "exchange": "DFM",
+      "sector": "Real Estate",
+      "price": 14.04,
+      "sharia_status": "Needs Sharia review",
+      "purification_pct": 3.0
+    },
+    {
+      "symbol": "EMAARDEV.AE",
+      "name": "Emaar Development",
+      "exchange": "DFM",
+      "sector": "Real Estate",
+      "price": 14.7,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.0
+    },
+    {
+      "symbol": "DIB.AE",
+      "name": "Dubai Islamic Bank",
+      "exchange": "DFM",
+      "sector": "Islamic Banking",
+      "price": 9.68,
+      "sharia_status": "Compliant",
+      "purification_pct": 0.0
+    },
+    {
+      "symbol": "DEWA.AE",
+      "name": "Dubai Electricity & Water Authority",
+      "exchange": "DFM",
+      "sector": "Utilities",
+      "price": 2.92,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.0
+    },
+    {
+      "symbol": "SALIK.AE",
+      "name": "Salik",
+      "exchange": "DFM",
+      "sector": "Infrastructure",
+      "price": 6.02,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.0
+    },
+    {
+      "symbol": "PARKIN.AE",
+      "name": "Parkin",
+      "exchange": "DFM",
+      "sector": "Infrastructure",
+      "price": 6.59,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.5
+    },
+    {
+      "symbol": "AIRARABIA.AE",
+      "name": "Air Arabia",
+      "exchange": "DFM",
+      "sector": "Transport",
+      "price": 5.27,
+      "sharia_status": "Needs Sharia review",
+      "purification_pct": 3.0
+    },
+    {
+      "symbol": "TECOM.AE",
+      "name": "TECOM Group",
+      "exchange": "DFM",
+      "sector": "Real Estate",
+      "price": 3.28,
+      "sharia_status": "Compliant",
+      "purification_pct": 1.5
+    }
+  ],
+  "transcript": [
+    {
+      "key": "chief",
+      "name": "Saeed",
+      "role": "Chief Investment Advisor",
+      "round": "review",
+      "text": "Good morning, everyone. Let me open with the track record. This is our first recorded meeting, so we have no earlier picks to score yet; from today every idea we make will be measured against the market price. That is the lesson I want us to carry: write down the price, the target, and the reason, so we can be honest with our client later. The backdrop is strong but stretched. Abu Dhabi closed Monday around 10,190, up about 0.6%, its fourth weekly gain and above 10,000. Dubai edged up to about 6,764 after the best month in more than ten years. AD Ports stopped trading today ahead of delisting, and the Federal Reserve is expected to raise rates tomorrow. So: capital first. Omar, Layla, give me your best ideas, with numbers."
+    },
+    {
+      "key": "adx",
+      "name": "Omar",
+      "role": "ADX Equity Analyst",
+      "round": "pitches",
+      "text": "Thank you, Saeed. My first idea is ADNOC Gas at about AED 3.60. Third-quarter profit was USD 1.34 billion, guidance for the year was raised, and the company pays a dividend that grows 5% every year to 2030, about 5% yield today. The December quarterly payment lands today. Second, ADNOC Logistics & Services at about 8.11: 17 analysts rate it Buy, with an average target near 8.65, and its long-term ADNOC contracts give visibility. Third, Aldar at about 9.64. Q3 beat estimates, the backlog is about AED 71.6 billion and the consensus target is 10.38. The stock fell nearly a third between February and July, so the rebound has room. Finally ADNOC Drilling for income: record Q3 and a USD 1.05 billion dividend floor. One housekeeping note: AD Ports holders will receive AED 6.25 a share in cash; there is nothing to do there."
+    },
+    {
+      "key": "dfm",
+      "name": "Layla",
+      "role": "DFM Equity Analyst",
+      "round": "pitches",
+      "text": "Saeed, Dubai is where the momentum is, but I want quality, not hype. First, Dubai Islamic Bank at about 9.68. Its deal to acquire Emirates Islamic will create the UAE's largest Islamic bank, and higher profit rates help its margins. Second, Parkin at about 6.59: new paid zones, variable pricing and a growing city, with almost no debt. Third, Salik at about 6.02: the toll-road monopoly, steady traffic growth and twice-yearly dividends. Fourth, DEWA at 2.92 for income, a fixed AED 6.2 billion dividend, about 4.25% yield. One more thing everyone should know: Emaar Properties' AED 15 cash offer for Emaar Development closes on Thursday at 3 pm. Emaar Development trades around 14.70, so the gain left is only about 2%. That is not a buy; holders should simply decide whether to accept."
+    },
+    {
+      "key": "risk",
+      "name": "Yousef",
+      "role": "Risk Manager",
+      "round": "challenge",
+      "text": "Good ideas, but let me be the cold shower. First, the Fed is priced at about 98% for a hike tomorrow, and the dirham follows the dollar. That hurts Aldar, Salik and DEWA, which trade partly like bonds. Second, Dubai Islamic Bank jumped about 42% in November; Layla, you are buying after the party has started, so only small amounts and only on dips toward 9.30. Third, Air Arabia now sits above every analyst target, so I would not chase it. Fourth, oil: Brent is about USD 93 after falling nearly 19% in November, and OPEC+ is divided. Omar, ADNOC Gas is fine because its dividend is contracted, but Drilling and Logistics depend on activity. What would make me comfortable: buy in two halves, before and after the Fed, keep 25–30% cash, and no single stock above 10% of the portfolio."
+    },
+    {
+      "key": "income",
+      "name": "Mariam",
+      "role": "Dividend & Income Specialist",
+      "round": "challenge",
+      "text": "On income, I am happy with three names. DEWA has a fixed dividend policy of AED 6.2 billion a year, so the 4.25% yield is not a trap. ADNOC Distribution promises at least 20.57 fils a share, about 5.2% at 3.95, and ADNOC Gas grows its payout 5% a year. Note ADNOC Gas went ex-dividend on 18 November, so anyone buying today waits until the next quarter for the payout. ADNOC Drilling's floor is solid but the yield is closer to 4%. Salik pays twice a year and has a good record. I do warn against chasing yield in stocks that have just jumped: a 4% yield bought at the top can be wiped out by one bad month. And Yousef is right: if UAE deposit rates rise again, utilities must yield clearly above deposits to be worth owning."
+    },
+    {
+      "key": "sharia",
+      "name": "Abdullah",
+      "role": "Sharia Compliance Officer",
+      "round": "challenge",
+      "text": "Under AAOIFI Standard 21, the business screen is clean for ADNOC Gas, ADNOC Drilling, ADNOC Logistics, ADNOC Distribution, Borouge, Aldar, DEWA, Salik, Parkin and TECOM. Dubai Islamic Bank and Abu Dhabi Islamic Bank are accepted on their own Sharia boards. I could not fully verify the three ratios — debt and interest-bearing cash under 30% of market value, non-permissible income under 5% — from public sources today; for the large utilities and Salik debt looks comfortably below 30%. I am cautious on three: Emaar Properties, because of hotel income and large cash deposits; e&, where debt is close to the 30% line; and Air Arabia. Those stay on review. Purification: give to charity about 1–2% of dividends from most picks, about 2% for ADNOC Distribution, and 0% for the Islamic banks. A qualified scholar or the company's Sharia board gives the final ruling."
+    },
+    {
+      "key": "adx",
+      "name": "Omar",
+      "role": "ADX Equity Analyst",
+      "round": "response",
+      "text": "Yousef, fair points. I keep ADNOC Gas as a Buy; its dividend is contracted and the payout grows regardless of the Fed. I move ADNOC Drilling to Accumulate, buy slowly, and I admit my price figure for it is less fresh than the others, so we check before buying. ADNOC Logistics stays Accumulate, and I accept Abdullah's request to re-check debt after full-year results. Aldar I keep, but in two halves around the Fed decision. Borouge I drop to Watch; polymer prices have not turned yet. I add Abu Dhabi Islamic Bank as a Hold at 24.50, a good bank I would only add to below 24. I drop e& from today's list until Abdullah is comfortable with the debt ratio."
+    },
+    {
+      "key": "dfm",
+      "name": "Layla",
+      "role": "DFM Equity Analyst",
+      "round": "response",
+      "text": "Yousef, I take your point on Dubai Islamic Bank. I keep it at Accumulate, but small buys only, on dips toward 9.30, because the Emirates Islamic deal changes the bank for the long term. Parkin and Salik stay; both are monopolies with pricing power, and I am happy to buy Salik at the lower end of 5.85–6.05. DEWA stays as Mariam's income anchor. I agree to leave Emaar Properties on the watchlist until Abdullah's review and the offer result on 11 December. Air Arabia goes to Avoid: above analyst targets and sensitive to any return of conflict. And for Emaar Development holders: the board calls AED 15 fair, so accepting before Thursday's 3 pm deadline is the sensible exit."
+    },
+    {
+      "key": "chief",
+      "name": "Saeed",
+      "role": "Chief Investment Advisor",
+      "round": "decision",
+      "text": "Here is my decision. The market is healthy but has run fast, and the Fed meets tomorrow. So we buy quality in stages and keep cash. Long term: ADNOC Gas is a Buy; Dubai Islamic Bank, Aldar and Salik are Accumulate. Medium term: Parkin and ADNOC Logistics Accumulate, Abu Dhabi Islamic Bank Hold, Borouge Watch. Income: DEWA Buy, ADNOC Distribution and ADNOC Drilling Accumulate. Watchlist: Emaar, e&, PureHealth, TECOM, Modon. Avoid Air Arabia after its run, Emaar Development for new money, and AD Ports, which has stopped trading. New money: 35% long term, 20% growth, 20% income, 25% cash. Half now, half after the Fed."
+    },
+    {
+      "key": "chief",
+      "name": "Saeed",
+      "role": "Chief Investment Advisor",
+      "round": "decision",
+      "text": "Thank you, team. Good debate, and honest about what we could not verify. Remember: we are paid to protect capital first and grow it second. The best returns often come from the patience to buy the second half on a quieter day. We meet again tomorrow after the Fed. Meeting closed."
+    }
+  ],
+  "track": {
+    "count": 0,
+    "positions": []
+  },
+  "decision": {
+    "headline": "Buy quality in two steps around tomorrow's US rate decision; keep 25% in cash",
+    "market_overview": "Abu Dhabi's index closed Monday near 10,190 (+0.6%), its fourth weekly gain and above 10,000; Dubai edged up to about 6,764 (+0.1%) after rising roughly 14–17% in November, its best month in over a decade, on hopes of US–Iran de-escalation and MSCI UAE upgrades. AD Ports stopped trading today before delisting (AED 6.25 cash). Emaar's AED 15 offer for Emaar Development closes Thursday. Brent is about USD 93, down sharply from November. The US Fed is expected to raise rates on 9 December.",
+    "picks": {
+      "long_term": [
+        {
+          "symbol": "ADNOCGAS.AD",
+          "name": "ADNOC Gas",
+          "exchange": "ADX",
+          "action": "Buy",
+          "conviction": "High",
+          "entry_zone": "3.45 – 3.60",
+          "target_price": 4.15,
+          "rationale": "Q3 net income USD 1.34bn, 2026 profit guidance raised; dividend rising 5% a year to 2030 (about 5% yield). Gas demand is steady even when oil prices fall.",
+          "key_risk": "Lower gas prices or an oil slump below USD 80 squeezing margins.",
+          "team_view": "Whole team agrees: core holding, buy in stages."
+        },
+        {
+          "symbol": "DIB.AE",
+          "name": "Dubai Islamic Bank",
+          "exchange": "DFM",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "9.30 – 9.70",
+          "target_price": 11.0,
+          "rationale": "Agreed to acquire Emirates Islamic, creating the largest Islamic bank in the UAE; a higher profit-rate environment supports margins.",
+          "key_risk": "Shares rose about 42% in November; integration and share-issue details could disappoint.",
+          "team_view": "Yousef wants small buys only, on dips toward 9.30."
+        },
+        {
+          "symbol": "ALDAR.AD",
+          "name": "Aldar Properties",
+          "exchange": "ADX",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "9.20 – 9.60",
+          "target_price": 10.4,
+          "rationale": "Q3 beat estimates, development backlog about AED 71.6bn, 17 analysts rate Buy (average target AED 10.38). Recurring rental income cushions the cycle.",
+          "key_risk": "A US rate hike this week and a cut to the 2026 handover target.",
+          "team_view": "Buy half now, half after the Fed decision."
+        },
+        {
+          "symbol": "SALIK.AE",
+          "name": "Salik",
+          "exchange": "DFM",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "5.85 – 6.05",
+          "target_price": 6.8,
+          "rationale": "Dubai toll-road monopoly with growing traffic and variable pricing; dividends paid twice a year.",
+          "key_risk": "Valuation is not cheap; higher rates make bond-like stocks less attractive.",
+          "team_view": "Steady compounder; Mariam likes the payout record."
+        }
+      ],
+      "medium_term": [
+        {
+          "symbol": "PARKIN.AE",
+          "name": "Parkin",
+          "exchange": "DFM",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "6.40 – 6.60",
+          "target_price": 7.3,
+          "rationale": "Dubai paid-parking operator benefiting from new zones, variable tariffs and population growth; little debt.",
+          "key_risk": "Stock already re-rated strongly since listing; any tariff pause hurts growth.",
+          "team_view": "Layla's top Dubai growth idea; team accepts at Medium conviction."
+        },
+        {
+          "symbol": "ADNOCLS.AD",
+          "name": "ADNOC Logistics & Services",
+          "exchange": "ADX",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "7.90 – 8.15",
+          "target_price": 8.85,
+          "rationale": "Analyst consensus Buy (17 analysts, average target about AED 8.65); fleet expansion and long-term ADNOC contracts.",
+          "key_risk": "Shipping rates fall if Gulf tensions ease further; debt from fleet expansion must stay under the 30% screen.",
+          "team_view": "Omar's pick; Abdullah asks to re-check the debt ratio after full-year results."
+        },
+        {
+          "symbol": "ADIB.AD",
+          "name": "Abu Dhabi Islamic Bank",
+          "exchange": "ADX",
+          "action": "Hold",
+          "conviction": "Medium",
+          "entry_zone": "23.80 – 24.50",
+          "target_price": 27.0,
+          "rationale": "Strong earnings growth, high return on equity, Islamic bank supervised by its own Sharia board; analysts rate Buy.",
+          "key_risk": "A sharp property or consumer-credit slowdown.",
+          "team_view": "Good bank, fair price; add only below 24."
+        },
+        {
+          "symbol": "BOROUGE.AD",
+          "name": "Borouge",
+          "exchange": "ADX",
+          "action": "Watch",
+          "conviction": "Low",
+          "entry_zone": "2.35 – 2.50",
+          "target_price": 2.9,
+          "rationale": "Weak petrochemical cycle is priced in; ADCB fair value AED 3.00; Borouge Group International merger is a long-term catalyst.",
+          "key_risk": "Polyolefin prices stay weak into 2027 and the dividend is trimmed.",
+          "team_view": "Yousef: wait for a clear turn in polymer prices."
+        }
+      ],
+      "income": [
+        {
+          "symbol": "DEWA.AE",
+          "name": "Dubai Electricity & Water Authority",
+          "exchange": "DFM",
+          "action": "Buy",
+          "conviction": "High",
+          "entry_zone": "2.85 – 2.95",
+          "target_price": 3.2,
+          "rationale": "Monopoly utility with a fixed AED 6.2bn dividend policy, about 4.25% yield; Dubai's population growth lifts demand.",
+          "key_risk": "Higher rates make a 4% yield look less attractive versus deposits.",
+          "team_view": "Mariam's safest income idea; team agrees."
+        },
+        {
+          "symbol": "ADNOCDIST.AD",
+          "name": "ADNOC Distribution",
+          "exchange": "ADX",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "3.85 – 3.95",
+          "target_price": 4.4,
+          "rationale": "Committed dividend of at least 20.57 fils a share (about 5.2% yield); fuel and convenience stations expanding in the UAE and Saudi Arabia.",
+          "key_risk": "Shops sell some items Abdullah wants checked; purify about 2% of dividends.",
+          "team_view": "Good income, small purification needed."
+        },
+        {
+          "symbol": "ADNOCDRILL.AD",
+          "name": "ADNOC Drilling",
+          "exchange": "ADX",
+          "action": "Accumulate",
+          "conviction": "Medium",
+          "entry_zone": "5.60 – 5.85",
+          "target_price": 6.5,
+          "rationale": "Record Q3 results, dividend floor of USD 1.05bn for 2026 growing at least 5% a year (about 4% yield), long-term ADNOC contracts.",
+          "key_risk": "Price figure is less certain than others; oil-capex slowdown if Brent stays near USD 90.",
+          "team_view": "Buy slowly; check today's price first."
+        }
+      ]
+    },
+    "watchlist": [
+      {
+        "symbol": "EMAAR.AE",
+        "reason": "Sharia review (hotel income, cash deposits); wait for offer result on 11 Dec."
+      },
+      {
+        "symbol": "EAND.AD",
+        "reason": "Debt may be close to the 30% AAOIFI limit; verify before buying."
+      },
+      {
+        "symbol": "PUREHEALTH.AD",
+        "reason": "Classification ok but ratios unverified; wait for a clearer entry."
+      },
+      {
+        "symbol": "TECOM.AE",
+        "reason": "Solid Dubai business parks landlord near AED 3.28; add later if rates settle."
+      },
+      {
+        "symbol": "MODON.AD",
+        "reason": "Growing developer but ratios unverified."
+      }
+    ],
+    "avoid": [
+      {
+        "symbol": "AIRARABIA.AE",
+        "reason": "Trades above all analyst targets after a big run; sensitive to conflict and fuel prices."
+      },
+      {
+        "symbol": "EMAARDEV.AE",
+        "reason": "Only about 2% upside to the AED 15 offer; holders should consider accepting."
+      },
+      {
+        "symbol": "ADPORTS.AD",
+        "reason": "Trading suspended today; being bought out and delisted at AED 6.25."
+      },
+      {
+        "symbol": "LULU.AD",
+        "reason": "Classified 'review' — not recommended until Sharia confirmation."
+      },
+      {
+        "symbol": "IHC.AD",
+        "reason": "Classified 'review' — conglomerate with financial-services exposure."
+      }
+    ],
+    "sharia_officer_note": "All picks pass the AAOIFI Standard 21 business screen; Dubai Islamic Bank and Abu Dhabi Islamic Bank are accepted on their own Sharia boards. I could not fully verify the debt, interest-bearing cash and non-permissible income ratios from public sources today, so treat them as estimates. Emaar Properties, e& and Air Arabia stay under review. Purify about 1–2% of dividends from most picks (about 2% for ADNOC Distribution, 0% for the Islamic banks). A qualified scholar or the company's Sharia board gives the final ruling.",
+    "risks": [
+      "The US Federal Reserve is expected to RAISE rates on 9 December; the UAE central bank usually follows, which can pressure property and high-dividend stocks.",
+      "Dubai rose about 14–17% in November and Abu Dhabi about 7%; after such a fast run, a 5–8% pullback would be normal.",
+      "Iran talks: the US has signalled the conflict could resume next year if talks fail; this would hit Dubai stocks first.",
+      "Oil: Brent is about USD 93, down sharply from November highs, with OPEC+ split and a possible 2027 supply surplus.",
+      "Some prices in this report come from public sites that were a few days old; check live prices before you buy."
+    ],
+    "closing_remarks": "Thank you, team. Good debate, and honest about what we could not verify. Remember: we are paid to protect capital first and grow it second. The best returns often come from the patience to buy the second half on a quieter day. We meet again tomorrow after the Fed. Meeting closed.",
+    "track_review": "This is the team's first recorded meeting, so there are no earlier picks to score. From today, every pick is tracked against its entry price and target.",
+    "client_advice": "Today, start buying ADNOC Gas (about AED 3.60) and DEWA (about AED 2.92), and make small first purchases of Dubai Islamic Bank, Aldar, Salik and Parkin within the entry zones below. Because the US is expected to raise interest rates tomorrow, invest only half of what you plan now and the other half after the decision. For new money, a simple split is 35% long-term holdings, 20% growth ideas, 20% income stocks, and keep 25% in cash. Do not buy Air Arabia after its big run, do not buy Emaar Development (only about 2% left before the AED 15 offer), and do not try to buy AD Ports, which stopped trading today and will be paid out at AED 6.25. If you already own Emaar Development, accepting the AED 15 offer before Thursday 10 December at 3 pm is the sensible exit. This is our first recorded meeting, so there are no earlier picks to hold, sell or exit yet. Remember to give to charity about 1–2% of the dividends you receive from these stocks (nothing for the Islamic banks), and check with a scholar if unsure."
+  }
+}
